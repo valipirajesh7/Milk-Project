@@ -1,0 +1,29 @@
+{
+    "project_info": {
+        "project_number": "612307605257",
+        "project_id": "v2-farm-fresh-milk",
+        "storage_bucket": "v2-farm-fresh-milk.firebasestorage.app"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:612307605257:android:d6064998e613243b9625d8",
+                "android_client_info": {
+                    "package_name": "com.v2.milk"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyBAao9Gw-IT3twa9VJh9G4NeeX2ZHSUhLU"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}
